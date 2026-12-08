@@ -4,16 +4,16 @@
     "url": "https://wiki.pfadfindenby.de",
     "icon": "https://icons.duckduckgo.com/ip3/wiki.pfadfindenby.de.ico",
     "slug": "wiki",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.47%",
     "uptimeYear": "99.89%",
     "time": 871,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 905,
+    "timeMonth": 904,
     "timeYear": 852,
     "dailyMinutesDown": {
       "2025-12-12": 27,
@@ -23,7 +23,8 @@
       "2026-04-03": 37,
       "2026-04-29": 90,
       "2026-08-10": 91,
-      "2026-11-14": 231
+      "2026-11-14": 231,
+      "2026-12-08": 1
     }
   },
   {
@@ -40,8 +41,8 @@
     "time": 878,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 877,
-    "timeYear": 883,
+    "timeMonth": 865,
+    "timeYear": 882,
     "dailyMinutesDown": {
       "2026-10-22": 601,
       "2026-10-21": 539
@@ -52,22 +53,23 @@
     "url": "https://auth.pfadfindenby.de",
     "icon": "https://icons.duckduckgo.com/ip3/auth.pfadfindenby.de.ico",
     "slug": "zentraler-login",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1102,
+    "time": 1103,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 1744,
-    "timeYear": 1234,
+    "timeMonth": 1764,
+    "timeYear": 1235,
     "dailyMinutesDown": {
       "2025-12-12": 27,
       "2026-03-13": 43,
       "2026-04-03": 36,
-      "2026-04-29": 89
+      "2026-04-29": 89,
+      "2026-12-08": 0
     }
   },
   {
@@ -81,11 +83,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
-    "time": 515,
+    "time": 525,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 500,
-    "timeYear": 535,
+    "timeMonth": 494,
+    "timeYear": 536,
     "dailyMinutesDown": {
       "2026-04-20": 59,
       "2026-05-23": 108,
@@ -100,7 +102,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/bayern.pfadfinden.de.ico",
     "slug": "homepage",
     "status": "up",
-    "uptime": "99.86%",
+    "uptime": "99.87%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -108,7 +110,7 @@
     "time": 668,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 672,
+    "timeMonth": 674,
     "timeYear": 673,
     "dailyMinutesDown": {
       "2026-01-08": 20,
@@ -144,7 +146,7 @@
     "time": 729,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 780,
+    "timeMonth": 774,
     "timeYear": 726,
     "dailyMinutesDown": {
       "2026-04-20": 58,
